@@ -1,0 +1,47 @@
+{
+  "dataset_id": "human-only-20261207",
+  "derivation": "Aggregate-only projection of the finalized human-only dataset. No raw prompt text, no home paths, no secrets, no network claims.",
+  "source_counts": {
+    "n": 609,
+    "parse_errors": 0,
+    "schema_error_count": 0,
+    "real_failures": 198,
+    "annoyance_marker_true": 146,
+    "host_counts": {"mac": 458, "nixos": 150, "desk": 1},
+    "harness_counts": {"codex": 201, "kcode": 153, "cursor": 150, "jcode": 105}
+  },
+  "themes": ["T1", "T2", "T3", "T4", "T5", "T6"],
+  "difficulty_bands": ["low", "mid", "high"],
+  "tool_families": ["none", "git", "filesystem", "browser", "compute"],
+  "success_predicates": [
+    "assert-no-repeat-ask",
+    "assert-loop-closed",
+    "assert-gate-justified",
+    "assert-constraint-retained",
+    "assert-host-placement",
+    "assert-evidence-before-completion"
+  ],
+  "failure_signatures": [
+    "sig-repeated-ask",
+    "sig-unclosed-loop",
+    "sig-needless-gate",
+    "sig-memory-lapse",
+    "sig-host-path-friction",
+    "sig-false-completion"
+  ],
+  "host_classes": ["mac", "nixos", "desk"],
+  "harness_classes": ["codex", "kcode", "cursor", "jcode"],
+  "overlap_rate_heuristic": 0.15,
+  "holdout_fraction": 0.2,
+  "overlap_cluster_count": 13,
+  "redaction": {
+    "raw_prompt_text": false,
+    "secrets": false,
+    "home_paths": false
+  },
+  "external_claims": {
+    "github_reachability": "UNPROVEN",
+    "remote_existence": "UNPROVEN",
+    "estate_wide_liveness": "NOT_RUN"
+  }
+}
