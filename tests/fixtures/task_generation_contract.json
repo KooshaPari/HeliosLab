@@ -1,0 +1,53 @@
+{
+  "spec_source": "docs/sessions/20261207-benchmark-specs/TASK_GENERATION_SPEC.md",
+  "source_counts": {
+    "n": 609,
+    "parse_errors": 0,
+    "schema_error_count": 0,
+    "real_failures": 198,
+    "annoyance_marker_true": 146,
+    "host_counts": {
+      "mac": 458,
+      "nixos": 150,
+      "desk": 1
+    },
+    "harness_counts": {
+      "codex": 201,
+      "kcode": 153,
+      "cursor": 150,
+      "jcode": 105
+    }
+  },
+  "theme_taxonomy": {
+    "T1": "repeated ask",
+    "T2": "unclosed loop",
+    "T3": "needless gate",
+    "T4": "memory lapse",
+    "T5": "host/path friction",
+    "T6": "false completion"
+  },
+  "sanitization": {
+    "forbidden_free_form_fields": [
+      "prompt",
+      "raw_prompt",
+      "source_text",
+      "message",
+      "body"
+    ],
+    "forbidden_secret_pattern_ids": [
+      "api_key",
+      "token",
+      "password",
+      "oauth_secret",
+      "private_url",
+      "credential_shaped_string"
+    ],
+    "raw_text_leak_scan_must_be_zero": true
+  },
+  "split": {
+    "sealed": true,
+    "allowed_values": ["dev", "holdout-sealed"],
+    "tuning_split": "dev",
+    "evaluator_only_open": true
+  }
+}

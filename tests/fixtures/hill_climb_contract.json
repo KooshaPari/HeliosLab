@@ -1,0 +1,38 @@
+{
+  "spec_source": "docs/sessions/20261207-benchmark-specs/HILL_CLIMB_PROTOCOL.md",
+  "keep_rule": {
+    "paired_bootstrap": {
+      "required": true,
+      "resample_unit": "overlap_group",
+      "min_iterations": 10000,
+      "p_two_sided_lt": 0.05,
+      "ci_required": true,
+      "cluster_count_required": true,
+      "seed_required": true
+    },
+    "all_gates_pass_rate": 1.0,
+    "gate_names": [
+      "success_predicate",
+      "sanitization",
+      "allowlist",
+      "metric_completeness",
+      "secret_scan",
+      "raw_text_leak_scan"
+    ],
+    "fast_fail_excluded_from_latency": true,
+    "no_caveat_upgrade": true,
+    "digest_integrity_required": true,
+    "no_partial_keeps": true
+  },
+  "state_machine": [
+    "BASELINE_FROZEN",
+    "PROPOSE_ONE_LAYER",
+    "DEV_TUNE",
+    "HOLDOUT_EVALUATE",
+    "KEEP",
+    "REJECT",
+    "REBASE_BASELINE"
+  ],
+  "one_layer_at_a_time": true,
+  "holdout_tuning_prohibited": true
+}

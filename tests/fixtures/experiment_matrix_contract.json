@@ -1,0 +1,39 @@
+{
+  "spec_source": "docs/sessions/20261207-benchmark-specs/EXPERIMENT_MATRIX_SPEC.md",
+  "runbook_source": "docs/sessions/20261207-benchmark-specs/RUNBOOK.md",
+  "trial_contract": {
+    "min_trials_per_cell": 5,
+    "concurrency_levels": [1, 5, 20],
+    "randomized_order": true,
+    "cache_axis": ["cold", "warm"],
+    "seed_recorded": true
+  },
+  "route_allowlist": {
+    "provider": "OpenCode Go",
+    "ids": ["hy4-flash", "iceman-contributor-free"],
+    "forbidden": ["deepseek", "openai-default"]
+  },
+  "result_row_columns_minimum": [
+    "dataset_digest",
+    "split_digest",
+    "task_id",
+    "overlap_group",
+    "harness",
+    "router",
+    "model",
+    "tools",
+    "context",
+    "git_mode",
+    "host",
+    "cache_state",
+    "concurrency",
+    "trial_index",
+    "classification",
+    "gate_result",
+    "e2e_ms",
+    "ttfb_ms",
+    "cost",
+    "trace_id"
+  ],
+  "verdicts": ["PASS", "FAIL", "NOT_RUN", "UNKNOWN", "UNPROVEN", "BLOCKED"]
+}
