@@ -1,0 +1,44 @@
+{
+  "emitter_schema": {
+    "digest": "b86d56f2e102d5cb7a34baf7d86a8c7a131f0bc65287dfe9d5eb17fa41cf395c",
+    "path": "docs/benchora_compare_schema.json"
+  },
+  "generator_commit": "5e8cea4c3d8ee55f012dfdf0572972a23c765d13",
+  "harness_build_ids": {
+    "codex": "UNPROVEN-not-pinned",
+    "cursor": "UNPROVEN-not-pinned",
+    "jcode": "UNPROVEN-not-pinned",
+    "kcode": "UNPROVEN-not-pinned"
+  },
+  "repo_commits": {
+    "helioslab": "5e8cea4c3d8ee55f012dfdf0572972a23c765d13"
+  },
+  "router_allowlist": {
+    "ids": [
+      "hy4-flash",
+      "iceman-contributor-free"
+    ],
+    "provider": "OpenCode Go"
+  },
+  "seed": 20261208,
+  "source_counts": {
+    "annoyance_marker_true": 146,
+    "harness_counts": {
+      "codex": 201,
+      "cursor": 150,
+      "jcode": 105,
+      "kcode": 153
+    },
+    "host_counts": {
+      "desk": 1,
+      "mac": 458,
+      "nixos": 150
+    },
+    "n": 609,
+    "parse_errors": 0,
+    "real_failures": 198,
+    "schema_error_count": 0
+  },
+  "split_digest": "f80a1e66bb25d8215a47ff9ab4e48828d776300eed24cacf128dd067af73de6e",
+  "task_set_digest": "a2e5a3fbbf11184e021560af2eeeccfdc66f3a906183eb9e7fdba43f415c36c5"
+}
